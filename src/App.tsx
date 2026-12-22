@@ -275,36 +275,7 @@ function Brand() {
   return (
     <a className="brand" href="#home" aria-label="IndigoWave Technologies home">
       <span className="brand-symbol" aria-hidden="true">
-        <svg viewBox="0 0 36 36" fill="none">
-          <ellipse
-            cx="18"
-            cy="18"
-            rx="12.5"
-            ry="4.5"
-            stroke="white"
-            strokeWidth="1.9"
-            transform="rotate(-35 18 18)"
-          />
-          <ellipse
-            cx="18"
-            cy="18"
-            rx="12.5"
-            ry="4.5"
-            stroke="white"
-            strokeWidth="1.9"
-            strokeOpacity="0.8"
-            transform="rotate(35 18 18)"
-          />
-          <ellipse
-            cx="18"
-            cy="18"
-            rx="5"
-            ry="12.5"
-            stroke="white"
-            strokeWidth="1.9"
-            strokeOpacity="0.6"
-          />
-        </svg>
+        <img src="/logo.png" alt="" className="brand-symbol-img" />
       </span>
       <span className="brand-copy">
         <strong>indigowave</strong>
