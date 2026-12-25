@@ -10,6 +10,7 @@ import {
   Vote,
   Truck,
   Building2,
+  Home,
   Globe2,
   Layers3,
   ShieldCheck,
@@ -29,7 +30,8 @@ type SectorId =
   | 'education'
   | 'civic'
   | 'mobility'
-  | 'enterprise';
+  | 'enterprise'
+  | 'property';
 
 interface Solution {
   number: string;
@@ -62,6 +64,7 @@ const sectorTabs: { id: SectorId; label: string }[] = [
   { id: 'civic', label: 'Civic & Elections' },
   { id: 'mobility', label: 'Mobility & Commerce' },
   { id: 'enterprise', label: 'Enterprise' },
+  { id: 'property', label: 'Property & Estate' },
 ];
 
 const solutions: Solution[] = [
@@ -130,6 +133,17 @@ const solutions: Solution[] = [
     products: ['HR management', 'Payroll solutions', 'Business automation'],
     icon: Building2,
     tone: 'rose',
+  },
+  {
+    number: '07',
+    title: 'Property & Estate Management',
+    tag: 'PROPTECH & ESTATES',
+    sector: 'property',
+    description:
+      'Connected digital operations for residential estates, commercial properties, tenants, maintenance requests and service-charge administration.',
+    products: ['Estate & facility ops', 'Tenant & lease portals', 'Service charge billing'],
+    icon: Home,
+    tone: 'indigo',
   },
 ];
 
@@ -261,6 +275,22 @@ const products: Product[] = [
     interestOption: 'Healthcare technology',
     mark: 'CH',
     color: 'product-teal',
+  },
+  {
+    name: 'Property & Estate',
+    category: 'Property & estate management',
+    sector: 'property',
+    description: 'Digital operations for estates, residential units and commercial properties.',
+    summary:
+      'Property & Estate helps property managers, estate associations and landlords oversee units, leases, service charges, visitor access and maintenance in one place.',
+    highlights: [
+      'Centralised property, unit, lease and resident directory',
+      'Automated service-charge invoicing, dues and payment tracking',
+      'Maintenance ticketing, facility logs and estate communication',
+    ],
+    interestOption: 'Property & estate management',
+    mark: 'PE',
+    color: 'product-indigo',
   },
 ];
 
@@ -670,7 +700,9 @@ function App() {
                 return (
                   <article className="solution-card" key={s.number}>
                     <div className="solution-top">
-                      <span className="solution-number">{s.number} / 06</span>
+                      <span className="solution-number">
+                        {s.number} / {String(solutions.length).padStart(2, '0')}
+                      </span>
                       <span className={`solution-icon ${s.tone}`}>
                         <Icon size={21} />
                       </span>
@@ -959,6 +991,9 @@ function App() {
                   <option value="Mobility and commerce">Mobility and commerce</option>
                   <option value="HR and enterprise solutions">
                     HR and enterprise solutions
+                  </option>
+                  <option value="Property & estate management">
+                    Property &amp; estate management
                   </option>
                   <option value="Partnership or investment">
                     Partnership or investment

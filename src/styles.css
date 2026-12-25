@@ -814,6 +814,10 @@ h1 {
   background: #fcebf0;
   color: #bf6281;
 }
+.indigo {
+  background: #edf0ff;
+  color: #4959df;
+}
 
 .solution-tag {
   font-size: 10.5px;
@@ -1000,6 +1004,10 @@ h1 {
 .product-teal {
   background: #d9f2f1;
   color: #247d7c;
+}
+.product-indigo {
+  background: #e5e8ff;
+  color: #4756d6;
 }
 
 .product-arrow {
